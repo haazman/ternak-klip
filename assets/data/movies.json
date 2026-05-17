@@ -1,0 +1,222 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "overview": "A thief who steals corporate secrets through the use of dream-sharing technology is given the inverse task of planting an idea into the mind of a C.E.O.",
+    "release_date": "2010-07-16",
+    "vote_average": 8.8,
+    "runtime": 148,
+    "genres": ["Action", "Sci-Fi", "Thriller"],
+    "poster_url": "https://picsum.photos/seed/movie1/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie1bd/1920/1080"
+  },
+  {
+    "id": 2,
+    "title": "The Matrix",
+    "overview": "A computer hacker learns from mysterious rebels about the true nature of his reality and his role in the war against its controllers.",
+    "release_date": "1999-03-31",
+    "vote_average": 8.7,
+    "runtime": 136,
+    "genres": ["Action", "Sci-Fi"],
+    "poster_url": "https://picsum.photos/seed/movie2/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie2bd/1920/1080"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "overview": "A team of explorers travel through a wormhole in space in an attempt to ensure humanity's survival.",
+    "release_date": "2014-11-07",
+    "vote_average": 8.6,
+    "runtime": 169,
+    "genres": ["Adventure", "Drama", "Sci-Fi"],
+    "poster_url": "https://picsum.photos/seed/movie3/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie3bd/1920/1080"
+  },
+  {
+    "id": 4,
+    "title": "The Dark Knight",
+    "overview": "When the menace known as the Joker wreaks havoc and chaos on the people of Gotham, Batman must accept one of the greatest psychological and physical tests of his ability to fight injustice.",
+    "release_date": "2008-07-18",
+    "vote_average": 9.0,
+    "runtime": 152,
+    "genres": ["Action", "Crime", "Drama", "Thriller"],
+    "poster_url": "https://picsum.photos/seed/movie4/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie4bd/1920/1080"
+  },
+  {
+    "id": 5,
+    "title": "Pulp Fiction",
+    "overview": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "release_date": "1994-10-14",
+    "vote_average": 8.9,
+    "runtime": 154,
+    "genres": ["Crime", "Drama"],
+    "poster_url": "https://picsum.photos/seed/movie5/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie5bd/1920/1080"
+  },
+  {
+    "id": 6,
+    "title": "Fight Club",
+    "overview": "The lives of two mob hitmen, a boxer, a gangster and his wife, and a pair of diner bandits intertwine in four tales of violence and redemption.",
+    "release_date": "1999-10-15",
+    "vote_average": 8.8,
+    "runtime": 139,
+    "genres": ["Drama"],
+    "poster_url": "https://picsum.photos/seed/movie6/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie6bd/1920/1080"
+  },
+  {
+    "id": 7,
+    "title": "Forrest Gump",
+    "overview": "An insomniac office worker and a devil-may-care soap maker form an underground fight club that evolves into much more.",
+    "release_date": "1994-07-06",
+    "vote_average": 8.8,
+    "runtime": 142,
+    "genres": ["Drama", "Romance"],
+    "poster_url": "https://picsum.photos/seed/movie7/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie7bd/1920/1080"
+  },
+  {
+    "id": 8,
+    "title": "The Shawshank Redemption",
+    "overview": "The presidencies of Kennedy and Johnson, the Vietnam War, the Watergate scandal and other historical events unfold from the perspective of an Alabama man with an IQ of 75, whose only desire is to be reunited with his childhood sweetheart.",
+    "release_date": "1994-09-23",
+    "vote_average": 8.8,
+    "runtime": 142,
+    "genres": ["Drama", "Romance"],
+    "poster_url": "https://picsum.photos/seed/movie8/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie8bd/1920/1080"
+  },
+  {
+    "id": 9,
+    "title": "The Godfather",
+    "overview": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+    "release_date": "1972-03-24",
+    "vote_average": 9.2,
+    "runtime": 175,
+    "genres": ["Crime", "Drama"],
+    "poster_url": "https://picsum.photos/seed/movie9/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie9bd/1920/1080"
+  },
+  {
+    "id": 10,
+    "title": "Goodfellas",
+    "overview": "The story of Henry Hill and his life in the mob, covering his relationship with his wife Karen Hill and his mob partners Jimmy Conway and Tommy DeVito in the Italian-American crime syndicate.",
+    "release_date": "1990-09-19",
+    "vote_average": 8.7,
+    "runtime": 146,
+    "genres": ["Biography", "Crime", "Drama"],
+    "poster_url": "https://picsum.photos/seed/movie10/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie10bd/1920/1080"
+  },
+  {
+    "id": 11,
+    "title": "The Lord of the Rings: The Return of the King",
+    "overview": "Gandalf and Aragorn lead the World of Men against Sauron's army to draw his gaze from Frodo and Sam as they approach Mount Doom with the One Ring.",
+    "release_date": "2003-12-17",
+    "vote_average": 9.0,
+    "runtime": 201,
+    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "poster_url": "https://picsum.photos/seed/movie11/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie11bd/1920/1080"
+  },
+  {
+    "id": 12,
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "overview": "A meek Hobbit from the Shire and eight companions set out on a journey to destroy the powerful One Ring and save Middle-earth from the Dark Lord Sauron.",
+    "release_date": "2001-12-19",
+    "vote_average": 8.8,
+    "runtime": 178,
+    "genres": ["Action", "Adventure", "Drama", "Fantasy"],
+    "poster_url": "https://picsum.photos/seed/movie12/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie12bd/1920/1080"
+  },
+  {
+    "id": 13,
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "overview": "After the Rebels are brutally overpowered by the Empire on the ice planet Hoth, Luke Skywalker begins Jedi training with Yoda, while his friends are pursued across the galaxy by Darth Vader and bounty hunter Boba Fett.",
+    "release_date": "1980-06-20",
+    "vote_average": 8.7,
+    "runtime": 124,
+    "genres": ["Action", "Adventure", "Fantasy", "Sci-Fi"],
+    "poster_url": "https://picsum.photos/seed/movie13/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie13bd/1920/1080"
+  },
+  {
+    "id": 14,
+    "title": "Gladiator",
+    "overview": "A former Roman General sets out to exact vengeance against the corrupt emperor who murdered his family and sent him into slavery.",
+    "release_date": "2000-05-05",
+    "vote_average": 8.5,
+    "runtime": 155,
+    "genres": ["Action", "Adventure", "Drama"],
+    "poster_url": "https://picsum.photos/seed/movie14/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie14bd/1920/1080"
+  },
+  {
+    "id": 15,
+    "title": "The Silence of the Lambs",
+    "overview": "Two imprisoned men bond over a number of years, finding solace and eventual redemption through acts of common decency.",
+    "release_date": "1991-02-14",
+    "vote_average": 8.6,
+    "runtime": 118,
+    "genres": ["Crime", "Drama", "Thriller"],
+    "poster_url": "https://picsum.photos/seed/movie15/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie15bd/1920/1080"
+  },
+  {
+    "id": 16,
+    "title": "The Lion King",
+    "overview": "Lion prince Simba and his father are targeted by his bitter uncle, who wants to ascend the throne himself.",
+    "release_date": "1994-06-24",
+    "vote_average": 8.5,
+    "runtime": 88,
+    "genres": ["Animation", "Adventure", "Drama", "Family", "Musical"],
+    "poster_url": "https://picsum.photos/seed/movie16/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie16bd/1920/1080"
+  },
+  {
+    "id": 17,
+    "title": "The Avengers",
+    "overview": "Earth's mightiest heroes must come together and learn to fight as a team if they are going to stop the mischievous Loki and his alien army from enslaving humanity.",
+    "release_date": "2012-05-04",
+    "vote_average": 8.0,
+    "runtime": 143,
+    "genres": ["Action", "Adventure", "Sci-Fi"],
+    "poster_url": "https://picsum.photos/seed/movie17/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie17bd/1920/1080"
+  },
+  {
+    "id": 18,
+    "title": "Jurassic Park",
+    "overview": "A pragmatic paleontologist visiting an almost complete theme park is tasked with protecting a couple of kids after a power failure causes the park's cloned dinosaurs to run loose.",
+    "release_date": "1993-06-11",
+    "vote_average": 8.2,
+    "runtime": 127,
+    "genres": ["Action", "Adventure", "Sci-Fi", "Thriller"],
+    "poster_url": "https://picsum.photos/seed/movie18/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie18bd/1920/1080"
+  },
+  {
+    "id": 19,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "overview": "Teen Miles Morales becomes the Spider-Man of his universe, and must join with five spider-powered individuals from other dimensions to stop a threat for all realities.",
+    "release_date": "2018-12-14",
+    "vote_average": 8.4,
+    "runtime": 117,
+    "genres": ["Animation", "Action", "Adventure", "Family", "Sci-Fi"],
+    "poster_url": "https://picsum.photos/seed/movie19/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie19bd/1920/1080"
+  },
+  {
+    "id": 20,
+    "title": "Avengers: Endgame",
+    "overview": "After the devastating events of Infinity War, the universe is in ruins. With the help of remaining allies, the Avengers assemble once more in order to reverse Thanos' actions and restore balance to the universe.",
+    "release_date": "2019-04-26",
+    "vote_average": 8.4,
+    "runtime": 181,
+    "genres": ["Action", "Adventure", "Drama", "Sci-Fi"],
+    "poster_url": "https://picsum.photos/seed/movie20/500/750",
+    "backdrop_url": "https://picsum.photos/seed/movie20bd/1920/1080"
+  }
+]
