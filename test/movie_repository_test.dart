@@ -31,25 +31,19 @@ void main() {
 
   group('getMovies', () {
     test('should return a list of movies when data source is successful', () async {
-      // Arrange
       when(() => mockDataSource.getMovies()).thenAnswer((_) async => tMovieModelList);
 
-      // Act
       final result = await repository.getMovies(page: 1, limit: 10);
 
-      // Assert
       expect(result, equals(tMovieModelList));
       verify(() => mockDataSource.getMovies());
     });
 
     test('should return empty list when page exceeds available data', () async {
-      // Arrange
       when(() => mockDataSource.getMovies()).thenAnswer((_) async => tMovieModelList);
 
-      // Act
       final result = await repository.getMovies(page: 2, limit: 10);
 
-      // Assert
       expect(result, isEmpty);
     });
   });
