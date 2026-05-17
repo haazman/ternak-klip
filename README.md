@@ -9,12 +9,12 @@ Untuk menjalankan aplikasi ini di environment lokal Anda, pastikan Anda telah me
 1. Clone repositori ini atau ekstrak file proyek ke komputer Anda.
 2. Buka terminal dan arahkan ke direktori root proyek (/ternak klip).
 3. Jalankan perintah untuk mengunduh semua dependensi:
-   ``bash
+   ``
    flutter pub get
    ``
 4. Sambungkan emulator atau perangkat fisik (Android/iOS).
 5. Jalankan aplikasi dengan perintah:
-   ``bash
+   ``
    flutter run
    ``
 
@@ -30,7 +30,7 @@ Pendekatan ini memberikan **Separation of Concerns (Pemisahan Tanggung Jawab)** 
 
 ## 3. State Management yang Dipilih dan Alasannya
 
-Aplikasi ini menggunakan **Riverpod** (lutter_riverpod).
+Aplikasi ini menggunakan **Riverpod** (Flutter_riverpod).
 
 **Alasan Pemilihan:**
 1.  **Compile-safe & Bebas dari Context:** Riverpod tidak bergantung pada Build-Context Flutter, sehingga menghindari error *ProviderNotFoundException* yang sering terjadi di Provider lawas.
